@@ -1,0 +1,8 @@
+Taks:
+  -Displaying count on the screen from model to the view (UI)(using MVVM) using no thread mechanisum.
+  -Take the userinput in view (UI) and display string response from the model using thread mechanisum for received user input.
+  
+Improvments needed:
+  - Implement the Dispose
+  - Give Better names
+  - Rearrage the code with proper regions.
